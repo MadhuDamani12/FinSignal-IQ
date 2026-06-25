@@ -1,4 +1,4 @@
-# Reddit Finance Signal Classifier
+# Reddit Finance Signal Classifier - FinSignalIQ
 
 A fine-tuned DistilBERT model that classifies Reddit posts from r/personalfinance, r/investing, and r/wallstreetbets into four categories: `seeking_advice`, `analysis_or_insight`, `personal_outcome`, and `noise`. The goal is to separate genuine financial signal from noise across communities with very different cultures and signal-to-noise ratios.
 
